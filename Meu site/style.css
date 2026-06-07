@@ -1,0 +1,74 @@
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    max-width:900px;
+    margin:50px auto;
+}
+
+.logo{
+    width:220px;
+    margin-bottom:50px;
+}
+
+.subtitulo {
+   text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #d8b4fe;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
+}
+
+.empresa{
+    background:rgba(255,255,255,.05);
+    border-left:4px solid #c084fc;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:50px;
+      margin: 0 auto 50px auto;
+    max-width: 700px;
+}
+
+.empresa p {
+    margin: 12px 0;
+    font-size: 1.1rem;
+    color: #d4d4d4;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.empresa a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.empresa a:hover {
+    color: #c084fc;
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.logo{
+    width: 350px;
+    display: block;
+    margin: 0 auto 50px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #c084fc;
+    transition: 0.3s;
+}
+
+.logo:hover{
+    transform: scale(1.05);
+}
